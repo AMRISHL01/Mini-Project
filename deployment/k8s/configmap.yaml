@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: crop-detection-config
+data:
+  redis-url: "redis://crop-detection-redis:6379/0"
+  api-version: "v1"
+  log-level: "INFO"
+  max-workers: "4"
+  tile-size: "512"
+  tile-overlap: "0.1"
+  pest-confidence-threshold: "0.8"
+  crop-confidence-threshold: "0.7"
+  ndvi-alert-threshold: "0.3"
+  batch-size: "16"
+  image-size: "640"
